@@ -1,6 +1,7 @@
 Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation process. To begin with please list your name/email/github username below.
 
 **Number Group Attendees**
+
 4
 
 **Link to Event Slack Channel:**
