@@ -1,6 +1,6 @@
 ### Developer Color Key
 ```diff
--  Chip
+-  Lawson
 +  Steve
 !  Mary
 #  Derrick
