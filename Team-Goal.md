@@ -1,12 +1,14 @@
 ## Goal Statement:
-<add human readable goal statement>
+To develop an End-to-End ETL Process that is multi-tenant capabilities with optimal performance.
 
 ## In Scope:
-```diff
-- In scope idea
-```
+
+•	ODI
+•	ADW
+•	OEM/OMC
+•	UPD
+•	Audit
 
 ## Out of Scope:
-```diff
-! Out of scope idea
-```
+
+•	Sizing/Platform
