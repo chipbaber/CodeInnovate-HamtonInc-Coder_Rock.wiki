@@ -9,18 +9,37 @@
 ### Ideas:
 
 ```diff
--	Managing Easily as new fields added
-- 
+- Managing Easily as new fields added
+- PII Data masking
+- Performance
+- Query Data
+- Easily repeatable
+- ODI Detect Changes
+- Sync to Clients DW
 ```
 
 ```diff
-+ Developer 2 Ideas
++ Self Service Rule Quality Engine
++ CI/CD
++ Multi-tenancy
++ Real time ETL
++ Data Movement Frequency
++ Oracle Data Guard for Replication
 ```
 
 ```diff
-! Developer 3 Ideas
+! Row Level Using custom rule table
+! DB Security Audit
+! Archive data in the adw based on retention
+! Reading data from multiple sources and load into ADW
 ```
 
 ```diff
-# Developer 4 Ideas
+# Use of Open Source Product
+# In memory vs on disk read in adw
+# Lift and shift accelerator for cloud
+# Sizing platform
+# Data access for ADW via API (SAAS)
+# Audit Balance Control
+# ADW integration with Big Data
 ```
