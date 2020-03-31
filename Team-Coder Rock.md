@@ -1,12 +1,12 @@
 ### Developer Color Key
-```diff 
-- Chip
-+ Developer 2
-! Developer 3
-# Developer 4 
+```diff
+- :squirrel: Chip
++ :suspect: Steve
+! :smiley_cat: Mary
+# :hear_no_evil: Derrick
 ```
 
-### Ideas: 
+### Ideas:
 
 ```diff
 - Developer 1 Ideas
