@@ -3,12 +3,13 @@ To develop an End-to-End ETL Process that is multi-tenant capabilities with opti
 
 ## In Scope:
 
-•	ODI
-•	ADW
-•	OEM/OMC
-•	UPD
-•	Audit
+- ODI
+- ADW
+- OEM/OMC
+- UPD
+- Audit
 
 ## Out of Scope:
 
-•	Sizing/Platform
+- Sizing/Platform
+- Performance Testing
