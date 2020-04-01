@@ -5,7 +5,7 @@
   * [Team-Goal][teamgoalrock]
 * Team-Coder-Paper
   * [Ideation][ideationpaper]
-  * [Team-Goal][teampaper]
+  * [Team-Goal][teamgoalpaper]
 * Team-Coder-Scissors
   * [Ideation][ideationscissors]
   * [Team-Goal][teamgoalscissors]
