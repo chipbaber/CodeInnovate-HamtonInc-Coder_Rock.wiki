@@ -1,12 +1,12 @@
 # Team Content
 * [Home][Home]
-* Team-Coder-Rock
+* ExpelliarmusBot
   * [Ideation][ideationrock]
   * [Team-Goals][teamgoalrock]
-* Team-Coder-Paper
+* MoorML
   * [Ideation][ideationpaper]
   * [Team-Goals][teamgoalpaper]
-* Team-Coder-Scissors
+* Deraak
   * [Ideation][ideationscissors]
   * [Team-Goals][teamgoalscissors]
 
