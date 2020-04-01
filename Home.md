@@ -14,7 +14,6 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 ---
 **Team 1**
----
 
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
