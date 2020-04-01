@@ -12,7 +12,9 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 [Zoom Link](https://oracle.zoom.us/my/frank.baber)
 
+---
 **Team 1**
+---
 
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
