@@ -1,19 +1,19 @@
 # Team Content
 * [Home][Home]
 * ExpelliarmusBot
-  * [Ideation][ideationrock]
-  * [Team-Goals][teamgoalrock]
+  * [Ideation][ideationexp]
+  * [Team-Goals][teamgoalexp]
 * MoorML
-  * [Ideation][ideationpaper]
-  * [Team-Goals][teamgoalpaper]
+  * [Ideation][ideationmoor]
+  * [Team-Goals][teamgoalmoor]
 * Deraak
-  * [Ideation][ideationscissors]
-  * [Team-Goals][teamgoalscissors]
+  * [Ideation][ideationderaak]
+  * [Team-Goals][teamgoalderaak]
 
 [Home]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki
-[ideationrock]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Rock
-[teamgoalrock]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-Rock
-[ideationpaper]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Paper
-[teamgoalpaper]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-Paper
-[ideationscissors]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Scissors
-[teamgoalscissors]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-Scissors
+[ideationexp]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-ExpelliarmusBot
+[teamgoalexp]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-ExpelliarmusBot
+[ideationmoor]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-MoorML
+[teamgoalmoor]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-MoorML
+[ideationderaak]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Deraak
+[teamgoalderaak]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-Deraak
