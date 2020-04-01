@@ -10,7 +10,7 @@
   * [Ideation][ideationscissors]
   * [Team-Goal][teamgoalscissors]
 
-[Home]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Team-Coder-Rock
+[Home]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki
 [ideationrock]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Rock
 [teamgoalrock]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goals-Team-Coder-Rock
 [ideationpaper]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Paper
