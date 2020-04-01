@@ -2,13 +2,13 @@
 * [Home][Home]
 * Team-Coder-Rock
   * [Ideation][ideationrock]
-  * [Team-Goal][teamgoalrock]
+  * [Team-Goals][teamgoalrock]
 * Team-Coder-Paper
   * [Ideation][ideationpaper]
-  * [Team-Goal][teamgoalpaper]
+  * [Team-Goals][teamgoalpaper]
 * Team-Coder-Scissors
   * [Ideation][ideationscissors]
-  * [Team-Goal][teamgoalscissors]
+  * [Team-Goals][teamgoalscissors]
 
 [Home]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki
 [ideationrock]: https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation-Team-Coder-Rock
