@@ -9,7 +9,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 [Zoom Link](https://oracle.zoom.us/my/frank.baber)
 
 ---
-**Team 1**
+**ExpelliarmusBot**
 
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
@@ -19,7 +19,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 | Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
 | Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
-**Team 2**
+**MoorML**
 
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
@@ -29,7 +29,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 | Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
 | Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
-**Team 3**
+**Deraak**
 
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
