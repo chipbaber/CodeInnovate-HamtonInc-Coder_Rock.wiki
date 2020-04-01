@@ -1,6 +1,6 @@
 # Team Content
 * [Home][Home]
-* [Team-Coder-Rock][techdocs]
+* Team-Coder-Rock
   * [Ideation][ideation]
   * [Team-Goal][teamgoal]
 
