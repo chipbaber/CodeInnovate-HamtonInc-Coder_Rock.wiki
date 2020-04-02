@@ -1,4 +1,4 @@
-## Hamton Inc Team Content
+#### Hamton Inc Team Content
 * [Home][Home]
 * ExpelliarmusBot
   * [Ideation][ideationexp]
