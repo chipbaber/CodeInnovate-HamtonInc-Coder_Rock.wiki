@@ -10,7 +10,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 **Templates:**
 
-[Lightening Talk](https://oracle.zoom.us/my/frank.baber)
+[Lightening Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/templates)
 
 ---
 **ExpelliarmusBot**
