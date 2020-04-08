@@ -12,8 +12,6 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 [Lightening Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Templates/lightning_talk_template.pptx)
 
-[Judging Sheet](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Templates/Judging_Sheet.docx)
-
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
