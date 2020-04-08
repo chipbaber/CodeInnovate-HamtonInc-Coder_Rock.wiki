@@ -1,4 +1,4 @@
-Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation process. To begin with please list your name/email/github username below.
+Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation and goal setting process. To begin with please list your name/email/github username below.
 
 **Link to Event Slack Channel:**
 
