@@ -17,11 +17,11 @@ Lead Up to the Event
 
 **Slack:** We will be using Slack to communicate.  [**Here is the link to your event slack channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack).
 
-Event Days
----
-**Zoom:** We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
+**Zoom:** We will also be using zoom leading up to and throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
 
-**Ideation/Team Goals:** Use The 
+During Event
+---
+**Ideation/Team Goals:** We start off by having you ideate on your use cases by flushing out ideas on approaches to solve your problem, and setting team goals (including specifying what is in and out of scope.  
 
 **Presentation:** On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
 
