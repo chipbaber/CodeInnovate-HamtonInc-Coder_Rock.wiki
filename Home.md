@@ -14,7 +14,7 @@ We will be using Slack to communicate.  [**Here is the link to your event slack 
 
 We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
 
-On the final day you will present your solution to management, and use a [**Lightning Talk Template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
+On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
 
 Leading up to the Code Innovate event you will need to set up your tenancy with users and services in advance to avoid delays in building out your solutions.  Use [**this sample template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration) as a guideline.
 
