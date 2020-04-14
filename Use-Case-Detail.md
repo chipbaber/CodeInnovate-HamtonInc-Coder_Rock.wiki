@@ -1,1 +1,1 @@
-## Use Case Details:
+## Use Case Detail:
