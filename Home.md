@@ -4,14 +4,13 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 [**Link to Zoom**](https://oracle.zoom.us/my/frank.baber)
 
-**Templates:**
-[Lightning Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx)
+[**Lightning Talk Template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx)
 
-**Service Configuration:**
-[Sample Template](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration)
+[**Configure Services - Sample Template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration)
 
-**Use Case Detail:**
-[Fill out details of your use cases here](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail)
+[**Fill out details of your use cases here**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail)
+
+**Enter Team Members Here:**
 
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
