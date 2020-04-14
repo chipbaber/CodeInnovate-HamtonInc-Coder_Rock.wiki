@@ -10,15 +10,19 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 | Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
 | Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
+**Use Case:** Once your teams are formed you can document details about your use case on [**this page**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail).
+
+**Tenancy/Service Configuration:**  Leading up to the Code Innovate event you will need to set up your tenancy with users and services in advance to avoid delays in building out your solutions.  Use [**this sample template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration) as a guideline.
+
 **Slack:** We will be using Slack to communicate.  [**Here is the link to your event slack channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack).
 
 **Zoom:** We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
 
-On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
+**Presentation:** On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
 
-Leading up to the Code Innovate event you will need to set up your tenancy with users and services in advance to avoid delays in building out your solutions.  Use [**this sample template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration) as a guideline.
 
-Once your teams are formed you can document details about your use case on [**this page**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail).
+
+
 
 
 
