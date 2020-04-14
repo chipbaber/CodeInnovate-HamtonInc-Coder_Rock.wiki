@@ -1,6 +1,6 @@
 Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation and goal setting process. To begin with please list your name/email/github username below.
 
-**Enter Team Members Here:**
+Enter Team Members Here:
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
