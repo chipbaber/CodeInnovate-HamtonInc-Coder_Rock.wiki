@@ -10,6 +10,8 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 | Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
 | Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
+##Lead Up to the Event
+
 **Use Case:** Once your teams are formed you can document details about your use case on [**this page**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail).
 
 **Tenancy/Service Configuration:**  Leading up to the Code Innovate event you will need to set up your tenancy with users and services in advance to avoid delays in building out your solutions.  Use [**this sample template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration) as a guideline.
