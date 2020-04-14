@@ -1,5 +1,15 @@
 Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation and goal setting process. To begin with please list your name/email/github username below.
 
+**Enter Team Members Here:**
+---
+| Name 	        | Email	                |Github Username: | Phone:       |
+|---	        |---	                |---	          |---	         |
+| Chip Baber  	| frank.baber@oracle.com  	| chipbaber 	  | 703-364-1521 |
+| Steve Nichols  	| snichols@hamton.com  	| snichols 	  | 555-555-1234 |
+| Joe Hahn  	| joe.hahn@oracle.com  	| joethemadscientist 	  | 555-555-1222 |
+| Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
+| Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
+
 We will be using Slack to communicate.  [**Link to Event Slack Channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack)
 
 We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
@@ -10,14 +20,5 @@ Leading up to the Code Innovate event you will need to set up your tenancy with 
 
 Once your teams are formed you can document details about your use case on [**this page**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail).
 
-**Enter Team Members Here:**
 
----
-| Name 	        | Email	                |Github Username: | Phone:       |
-|---	        |---	                |---	          |---	         |
-| Chip Baber  	| frank.baber@oracle.com  	| chipbaber 	  | 703-364-1521 |
-| Steve Nichols  	| snichols@hamton.com  	| snichols 	  | 555-555-1234 |
-| Joe Hahn  	| joe.hahn@oracle.com  	| joethemadscientist 	  | 555-555-1222 |
-| Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
-| Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
