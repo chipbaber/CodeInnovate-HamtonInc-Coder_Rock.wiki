@@ -13,7 +13,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 [Sample Template](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Service-Configuration)
 
 **Use Case Detail**
-https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail
+[Fill out details of your use cases here](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail)
 
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
