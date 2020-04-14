@@ -10,9 +10,9 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 | Lawson Smith  	| lsmith@hamton.com  	| smithtown3 	  | 555-555-4569 |
 | Derrick Cameron  	| dcameron@hamton.com  	| derrick4life 	  | 555-555-4811 |
 
-We will be using Slack to communicate.  [**Here is the link to your event slack channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack).
+**Slack:** We will be using Slack to communicate.  [**Here is the link to your event slack channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack).
 
-We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
+**Zoom:** We will also be using zoom throughout the event.  We will be using [**this meeting ID**](https://oracle.zoom.us/my/frank.baber), and each team will use their own breakout room to collaborate.
 
 On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
 
