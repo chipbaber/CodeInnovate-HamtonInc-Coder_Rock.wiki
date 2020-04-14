@@ -1,11 +1,9 @@
 Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation and goal setting process. To begin with please list your name/email/github username below.
 
 **Link to Event Slack Channel:**
-
 [Slack Link](https://app.slack.com/client/T010P2VN7R8/learning-slack)
 
 **Link to Zoom:**
-
 [Zoom Link](https://oracle.zoom.us/my/frank.baber)
 
 **Templates:**
@@ -17,6 +15,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 **Use Case Detail**
 https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Use-Case-Detail
+
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
