@@ -12,6 +12,10 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 
 [Lightening Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx)
 
+**Service Configuration:**
+
+[Lightening Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx)
+
 ---
 | Name 	        | Email	                |Github Username: | Phone:       |
 |---	        |---	                |---	          |---	         |
