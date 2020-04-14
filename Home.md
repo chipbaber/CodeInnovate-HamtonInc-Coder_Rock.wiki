@@ -1,7 +1,6 @@
 Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team through the ideation and goal setting process. To begin with please list your name/email/github username below.
 
-**Link to Event Slack Channel:**
-[Slack Link](https://app.slack.com/client/T010P2VN7R8/learning-slack)
+[**Link to Event Slack Channel**](https://app.slack.com/client/T010P2VN7R8/learning-slack)
 
 [**Link to Zoom**](https://oracle.zoom.us/my/frank.baber)
 
