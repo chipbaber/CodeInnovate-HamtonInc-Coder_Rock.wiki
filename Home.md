@@ -21,7 +21,7 @@ Lead Up to the Event
 
 During Event
 ---
-**Ideation/Team Goals:** We start off by having you ideate on your use cases by flushing out ideas on approaches to solve your problem, and setting team goals (including specifying what is in and out of scope.  Use [this page](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation) to document your ideas and [this page] to set team goals.
+**Ideation/Team Goals:** We start off by having you ideate on your use cases by flushing out ideas on approaches to solve your problem, and setting team goals (including specifying what is in and out of scope.  Use [this page](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Ideation) to document your ideas and [this page] (https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/wiki/Goal-Statement) to set team goals.
 
 **Presentation:** On the final day you will present your solution to management, and use a [**lightning talk template**](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx) as part of the presentation.
 
