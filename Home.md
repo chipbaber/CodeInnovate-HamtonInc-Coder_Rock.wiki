@@ -3,7 +3,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 **Link to Event Slack Channel:**
 [Slack Link](https://app.slack.com/client/T010P2VN7R8/learning-slack)
 
-**[Link to Zoom]:**(https://oracle.zoom.us/my/frank.baber)
+[**Link to Zoom**](https://oracle.zoom.us/my/frank.baber)
 
 **Templates:**
 [Lightning Talk](https://github.com/chipbaber/CodeInnovate-HamtonInc-Coder_Rock/tree/master/Resources/lightning_talk_template.pptx)
