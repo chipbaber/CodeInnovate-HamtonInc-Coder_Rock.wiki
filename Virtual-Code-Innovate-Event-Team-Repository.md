@@ -3,7 +3,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 **Enter Team Members Here:**
 
 Team 1
-| Name 	        | Email	                |Github Username: | Phone:       | Mapped Oracle Engineer
+| Name 	        | Email	                |Github Username: | Phone:       | 
 |---	        |---	                |---	          |---	         |
 | Chip Baber  	| frank.baber@oracle.com  	| chipbaber 	  | 703-364-1521 |
 | Steve Nichols  	| snichols@hamton.com  	| snichols 	  | 555-555-1234 |
