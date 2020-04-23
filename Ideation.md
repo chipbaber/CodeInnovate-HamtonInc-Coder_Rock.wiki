@@ -40,6 +40,6 @@
 # Lift and shift accelerator for cloud
 # Sizing platform
 # Data access for ADW via API (SAAS)
-# Audit Balance Control
-# ADW integration with Big Data
+# ML stuff
+# Derrick stuff
 ```
